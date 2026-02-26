@@ -1,0 +1,15 @@
+{
+  "name": "subtrack",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "apps/web",
+    "apps/mobile",
+    "packages/core"
+  ],
+  "scripts": {
+    "web": "npm run dev --workspace=apps/web",
+    "mobile": "npm run start --workspace=apps/mobile",
+    "build:web": "npm run build --workspace=apps/web"
+  }
+}
